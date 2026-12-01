@@ -1,0 +1,7 @@
+id = "december-terminal-theme"
+name = "December Terminal"
+description = "A dark Zed theme with deep navy, terminal green, and colorful winter accents."
+version = "0.1.0"
+schema_version = 1
+authors = ["Dunya Kirkali"]
+repository = "https://github.com/dunyakirkali/december-terminal-zed"
